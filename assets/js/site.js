@@ -55,7 +55,7 @@ document.documentElement.classList.add("js");
         big.onload = function () { big.classList.remove("fading"); };
         big.src = next; big.alt = alt;
         if (big.complete) big.classList.remove("fading");
-      }, 200);
+      }, 400);
     }
     count.textContent = (current + 1) + " / " + tiles.length;
     // Warm the next photo so arrowing through is quick

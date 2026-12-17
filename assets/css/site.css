@@ -146,21 +146,21 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; }
    The header is named so it stays put while the page underneath fades. */
 @view-transition { navigation: auto; }
 .site-header { view-transition-name: site-header; }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; animation-timing-function: ease; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease; }
 
 /* Photos fade in as they arrive (only when JavaScript is on, so nothing is ever hidden without it) */
-.js main img { opacity: 0; transition: opacity .6s ease; }
+.js main img { opacity: 0; transition: opacity 1s ease; }
 .js main img.loaded { opacity: 1; }
 
 /* Gentle hover on grid photos */
-.tile img, .card img, .post-card img { transition: opacity .6s ease, transform .5s ease; }
+.tile img, .card img, .post-card img { transition: opacity 1s ease, transform .6s ease; }
 .tile:hover img, .card:hover img { transform: scale(1.015); }
 .tile, .card, .post-card > a:first-child { overflow: hidden; display: block; }
 
 /* Photo viewer fades in and out, and photos cross-fade when moving between them */
-.lb { display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
-.lb.open { opacity: 1; visibility: visible; transition: opacity .3s ease, visibility 0s; }
-.lb img { transition: opacity .25s ease; }
+.lb { display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity .5s ease, visibility 0s linear .5s; }
+.lb.open { opacity: 1; visibility: visible; transition: opacity .5s ease, visibility 0s; }
+.lb img { transition: opacity .45s ease; }
 .lb img.fading { opacity: 0; }
 
 /* Phone menu slides down */
