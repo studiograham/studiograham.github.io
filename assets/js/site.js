@@ -1,5 +1,16 @@
 // Studio|Graham — phone menu and photo lightbox (no libraries).
+document.documentElement.classList.add("js");
 (function () {
+  // Photos fade in once loaded
+  function markLoaded(img) { img.classList.add("loaded"); }
+  document.querySelectorAll("main img").forEach(function (img) {
+    if (img.complete && img.naturalWidth) markLoaded(img);
+    else {
+      img.addEventListener("load", function () { markLoaded(img); });
+      img.addEventListener("error", function () { markLoaded(img); });
+    }
+  });
+
   // Phone menu
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".menu-toggle");
@@ -31,11 +42,21 @@
   var current = 0;
   var lastFocus = null;
 
-  function show(i) {
+  function show(i, instant) {
     current = (i + tiles.length) % tiles.length;
     var t = tiles[current];
-    big.src = t.getAttribute("href");
-    big.alt = (t.querySelector("img") || {}).alt || "";
+    var next = t.getAttribute("href");
+    var alt = (t.querySelector("img") || {}).alt || "";
+    if (instant) { big.src = next; big.alt = alt; }
+    else {
+      // fade the current photo out, swap, fade the new one in once it has loaded
+      big.classList.add("fading");
+      setTimeout(function () {
+        big.onload = function () { big.classList.remove("fading"); };
+        big.src = next; big.alt = alt;
+        if (big.complete) big.classList.remove("fading");
+      }, 200);
+    }
     count.textContent = (current + 1) + " / " + tiles.length;
     // Warm the next photo so arrowing through is quick
     var n = new Image();
@@ -43,7 +64,7 @@
   }
   function open(i) {
     lastFocus = document.activeElement;
-    show(i);
+    show(i, true);
     lb.classList.add("open");
     document.body.style.overflow = "hidden";
     lb.querySelector(".lb-close").focus();
@@ -51,7 +72,6 @@
   function close() {
     lb.classList.remove("open");
     document.body.style.overflow = "";
-    big.removeAttribute("src");
     if (lastFocus) lastFocus.focus();
   }
 
