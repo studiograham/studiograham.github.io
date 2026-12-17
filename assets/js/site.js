@@ -35,10 +35,11 @@ document.documentElement.classList.add("js");
     '<button class="lb-close" aria-label="Close">&times;</button>' +
     '<button class="lb-prev" aria-label="Previous photo">&larr;</button>' +
     '<button class="lb-next" aria-label="Next photo">&rarr;</button>' +
-    '<div class="lb-count"></div>';
+    '<div class="lb-count"><span class="lb-caption"></span><span class="lb-num"></span></div>';
   document.body.appendChild(lb);
   var big = lb.querySelector("img");
-  var count = lb.querySelector(".lb-count");
+  var count = lb.querySelector(".lb-num");
+  var caption = lb.querySelector(".lb-caption");
   var current = 0;
   var lastFocus = null;
 
@@ -58,6 +59,7 @@ document.documentElement.classList.add("js");
       }, 400);
     }
     count.textContent = (current + 1) + " / " + tiles.length;
+    caption.textContent = t.getAttribute("data-caption") || "";
     // Warm the next photo so arrowing through is quick
     var n = new Image();
     n.src = tiles[(current + 1) % tiles.length].getAttribute("href");
