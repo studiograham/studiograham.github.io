@@ -87,7 +87,7 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; }
 .post-card { text-align: center; }
 .post-card img { aspect-ratio: 3 / 2; width: 100%; object-fit: cover; }
 .post-card time { display: block; color: var(--muted); font-size: 1rem; margin-top: 14px; }
-.post-card h2 { font-size: 1.6rem; margin: 6px 0; }
+.post-card h2 { font-size: 1.6rem; margin: 14px 0 6px; }
 .post-card h2 a { text-decoration: none; }
 .post-card .more { font-size: 1.1rem; }
 .post { max-width: 900px; margin: 0 auto; }
