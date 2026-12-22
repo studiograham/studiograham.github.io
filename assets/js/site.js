@@ -65,12 +65,21 @@ document.documentElement.classList.add("js");
     caption.textContent = t.getAttribute("data-caption") || "";
     // Warm the next photo so arrowing through is quick
     var n = new Image();
-    n.src = tiles[(current + 1) % tiles.length].getAttribute("href");
+    var nextPhoto = gallery && gallery.getAttribute("data-next-photo");
+    n.src = nextPhoto && current === tiles.length - 1 ? nextPhoto : tiles[(current + 1) % tiles.length].getAttribute("href");
   }
+  var leaving = false;
   function forward() {
-    if (nextUrl && current === tiles.length - 1) window.location.href = nextUrl;
-    else show(current + 1);
+    if (nextUrl && current === tiles.length - 1) {
+      leaving = true;
+      window.location.href = nextUrl;
+    } else show(current + 1);
   }
+  // The cross-fade between pages ignores clicks while it runs, so skip it here
+  window.addEventListener("pageswap", function (e) {
+    if (leaving && e.viewTransition) e.viewTransition.skipTransition();
+  });
+  window.addEventListener("pageshow", function () { leaving = false; });
   function open(i) {
     lastFocus = document.activeElement;
     show(i, true);
@@ -116,5 +125,9 @@ document.documentElement.classList.add("js");
   if (nextUrl && window.location.hash === "#view") {
     history.replaceState(null, "", window.location.pathname + window.location.search);
     open(0);
+    // Two frames, so the viewer is already showing when its fade is switched back on
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { document.documentElement.classList.remove("viewing"); });
+    });
   }
 })();

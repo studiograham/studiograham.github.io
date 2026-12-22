@@ -177,6 +177,11 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 .lb.open { opacity: 1; visibility: visible; transition: opacity .5s ease, visibility 0s; }
 .lb img { transition: opacity .45s ease; }
 .lb img.fading { opacity: 0; }
+/* The caption strip sits over the arrows on phones, so let taps through it */
+.lb .lb-count { pointer-events: none; }
+/* Arriving from the previous collection: straight into the viewer, no flash of the grid */
+.viewing main { visibility: hidden; }
+.viewing .lb { transition: none; }
 
 /* Phone menu slides down */
 @media (max-width: 700px) {
