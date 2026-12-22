@@ -56,9 +56,9 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 /* Handwriting for the logo, menu, titles and buttons; Cormorant Garamond for reading */
-.site-nav, .menu-toggle, .card span, .post-card h2, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .contact p, .hero-text a, .next-steps { font-family: var(--hand); }
+.site-nav, .menu-toggle, .card span, .post-card h2, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .lb .lb-caption, .contact p, .hero-text a, .next-steps { font-family: var(--hand); }
 /* The handwriting has very fine strokes, so thicken it slightly to keep it readable */
-h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .contact p, .hero-text a, .next-steps { -webkit-text-stroke: .022em currentColor; }
+h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .lb .lb-caption, .contact p, .hero-text a, .next-steps { -webkit-text-stroke: .022em currentColor; }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 8px; top: 8px; background: var(--paper); padding: 8px 12px; z-index: 100; }
@@ -153,13 +153,13 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
 /* Lightbox */
 .lb { position: fixed; inset: 0; background: var(--overlay); display: none; z-index: 1000; }
 .lb.open { display: flex; align-items: center; justify-content: center; }
-.lb img { max-width: calc(100vw - 120px); max-height: calc(100vh - 80px); width: auto; height: auto; object-fit: contain; box-shadow: 0 2px 20px rgba(0,0,0,.12); }
+.lb img { max-width: calc(100vw - 120px); max-height: calc(100vh - 100px); width: auto; height: auto; object-fit: contain; box-shadow: 0 2px 20px rgba(0,0,0,.12); }
 .lb button { position: absolute; background: none; border: 0; font-family: var(--hand); font-size: 2.6rem; color: var(--ink); cursor: pointer; padding: 10px 16px; }
 .lb .lb-close { top: 8px; right: 12px; }
 .lb .lb-prev { left: 4px; top: 50%; transform: translateY(-50%); }
 .lb .lb-next { right: 4px; top: 50%; transform: translateY(-50%); }
-.lb .lb-count { position: absolute; bottom: 12px; left: 0; right: 0; text-align: center; color: var(--muted); font-size: .9rem; padding: 0 60px; }
-.lb .lb-caption { color: var(--ink); font-style: italic; margin-right: .6em; }
+.lb .lb-count { position: absolute; bottom: 8px; left: 0; right: 0; text-align: center; color: var(--muted); font-size: .9rem; padding: 0 60px; }
+.lb .lb-caption { color: var(--ink); font-size: 1.8rem; line-height: 1.2; margin-right: .5em; }
 .lb .lb-caption:empty { display: none; }
 
 /* Phones */
@@ -173,7 +173,8 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
   .site-header.nav-open .site-nav { display: flex; }
   .home .site-header.nav-open .site-nav { color: var(--ink); text-shadow: none; }
   .gallery { columns: 2 140px; }
-  .lb img { max-width: 100vw; max-height: calc(100vh - 100px); }
+  .lb img { max-width: 100vw; max-height: calc(100vh - 170px); }
+  .lb .lb-caption { display: block; margin: 0; font-size: 1.6rem; text-wrap: balance; }
   .lb .lb-prev, .lb .lb-next { top: auto; bottom: 0; transform: none; }
 }
 
