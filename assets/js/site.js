@@ -1,14 +1,13 @@
 // Studio|Graham — phone menu and photo lightbox (no libraries).
 document.documentElement.classList.add("js");
 (function () {
-  // Photos fade in once loaded
-  function markLoaded(img) { img.classList.add("loaded"); }
+  // Photos still on their way are hidden behind a grey box, then fade in once loaded
   document.querySelectorAll("main img").forEach(function (img) {
-    if (img.complete && img.naturalWidth) markLoaded(img);
-    else {
-      img.addEventListener("load", function () { markLoaded(img); });
-      img.addEventListener("error", function () { markLoaded(img); });
-    }
+    if (img.complete) return;
+    function show() { img.classList.remove("waiting"); }
+    img.classList.add("waiting");
+    img.addEventListener("load", show);
+    img.addEventListener("error", show);
   });
 
   // Phone menu

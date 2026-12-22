@@ -15,20 +15,22 @@
   font-display: swap;
 }
 
-/* Lora (SIL Open Font Licence) for body text, hosted on this site */
-@font-face { font-family: "Lora"; src: url("../fonts/lora-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Lora"; src: url("../fonts/lora-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Lora"; src: url("../fonts/lora-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Lora"; src: url("../fonts/lora-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
+/* Cormorant Garamond (SIL Open Font Licence) for body text, hosted on this site.
+   Its strokes are fine and its letters small, so normal text uses the medium weight, enlarged to match. */
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; size-adjust: 119%; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; size-adjust: 119%; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; size-adjust: 119%; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; size-adjust: 119%; }
 
 :root {
   --hand: "StudiograhamOld", "Studiograham", "Segoe Print", "Bradley Hand", cursive;
-  --text: "Lora", Georgia, "Times New Roman", serif;
+  --text: "Cormorant Garamond", Garamond, Georgia, "Times New Roman", serif;
   --ink: #111;
   --muted: #6b6b6b;
   --paper: #fff;
   --accent: #253551;
   --line: #ddd;
+  --placeholder: #ececec;
   --overlay: rgba(255,255,255,.97);
   color-scheme: light dark;
   --gap: 12px;
@@ -40,6 +42,7 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--text);
+  font-variant-numeric: lining-nums; /* full-height numbers, clearer in camera details like f/1.7 */
   font-size: 1.1rem;
   line-height: 1.7;
   color: var(--ink);
@@ -52,8 +55,10 @@ main { flex: 1; padding: 0 var(--pad) 48px; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
-/* Handwriting for the logo, menu, titles and buttons; Lora for reading */
-.site-nav, .menu-toggle, .card span, .post-card h2, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .contact p { font-family: var(--hand); }
+/* Handwriting for the logo, menu, titles and buttons; Cormorant Garamond for reading */
+.site-nav, .menu-toggle, .card span, .post-card h2, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .contact p, .hero-text a, .next-steps { font-family: var(--hand); }
+/* The handwriting has very fine strokes, so thicken it slightly to keep it readable */
+h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .pager, .gear summary, .site-footer nav, .lb button, .contact p, .hero-text a, .next-steps { -webkit-text-stroke: .022em currentColor; }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 8px; top: 8px; background: var(--paper); padding: 8px 12px; z-index: 100; }
@@ -75,9 +80,23 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 .home .site-header { position: absolute; inset: 0 0 auto 0; }
 .home .site-nav, .home .menu-toggle { color: #111; }
 .home main { padding: 0; }
-.hero { height: 100vh; height: 100svh; }
-.hero img { width: 100%; height: 100%; object-fit: cover; }
+.hero { position: relative; overflow: hidden; height: 100vh; height: 100svh; background: #f3f3f3; }
+/* Slightly taller than the screen, so the photo's own signature stays out of the way of the link */
+.hero img { width: 100%; height: 106%; object-fit: cover; }
 .home .site-footer { display: none; }
+/* Tucked into the bottom right corner, in white over the dark trees */
+.hero-text { position: absolute; right: var(--pad); bottom: clamp(16px, 3.5vh, 36px); max-width: min(25em, 100% - 2 * var(--pad)); text-align: right; color: #fff; }
+.hero-text h1 { font-family: var(--text); -webkit-text-stroke: 0; font-size: clamp(1.1rem, 1.6vw, 1.45rem); line-height: 1.4; margin: 0; text-wrap: balance; }
+.hero-text a { display: inline-block; padding: 8px 0; font-size: clamp(1.8rem, 2.4vw, 2.3rem); line-height: 1.4; }
+
+/* Phones: frame the photo further right, where the trees are taller, so the white text stays readable */
+@media (max-width: 700px) {
+  .hero img { object-position: 93% 50%; }
+  .hero-text h1 { font-size: clamp(1rem, 4.7vw, 1.2rem); }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero img { width: 128%; max-width: none; height: 128%; margin-left: -28%; object-position: 50% 88%; margin-top: -20vh; }
+}
 
 /* Collections index */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px var(--gap); }
@@ -90,7 +109,8 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 .page-title { font-size: 2.4rem; margin: 0 0 20px; }
 .gallery { columns: 3 280px; column-gap: var(--gap); }
 .tile { display: block; margin: 0 0 var(--gap); break-inside: avoid; cursor: zoom-in; }
-.tile img { width: 100%; transition: opacity .2s; }
+/* Each photo's exact shape is set in the page, so columns don't reshuffle as photos arrive */
+.tile img { width: 100%; object-fit: cover; transition: opacity .2s; }
 .tile:hover img { opacity: .88; }
 .next-link { text-align: right; font-size: 1.8rem; margin-top: 24px; }
 
@@ -113,6 +133,7 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 /* About / Contact */
 .prose { max-width: 720px; margin: 0 auto; }
 .prose h1 { font-size: 3rem; margin-top: 0; }
+.next-steps { display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 1.8rem; line-height: 1.5; }
 .prose h2 { font-size: 2.3rem; margin: 32px 0 8px; }
 .gear details { border-top: 1px solid var(--line); padding: 10px 0; }
 .gear details:last-child { border-bottom: 1px solid var(--line); }
@@ -144,7 +165,7 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 @media (max-width: 700px) {
   body { font-size: 1.05rem; }
   .site-header { align-items: center; padding-top: 18px; padding-bottom: 18px; }
-  .logo img { width: min(230px, 62vw); }
+  .logo img { width: min(270px, 68vw); }
   .menu-toggle { flex-shrink: 0; margin-right: 2px; display: block; background: none; border: 0; font-family: var(--hand); font-size: 1.8rem; color: inherit; cursor: pointer; padding: 4px 0; }
   .site-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: center; gap: 6px;
               background: var(--overlay); padding: 16px 0 24px; color: var(--ink); text-shadow: none; }
@@ -163,9 +184,12 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 .site-header { view-transition-name: site-header; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease; }
 
-/* Photos fade in as they arrive (only when JavaScript is on, so nothing is ever hidden without it) */
-.js main img { opacity: 0; transition: opacity 1s ease; }
-.js main img.loaded { opacity: 1; }
+/* A soft grey box holds each photo's place, and the photo fades in when it arrives.
+   site.js adds "waiting" only to photos still on their way, so if it fails nothing stays hidden. */
+.tile, .thumb { background: var(--placeholder); }
+.thumb { display: block; aspect-ratio: 3 / 2; overflow: hidden; }
+.js main img { transition: opacity .4s ease, transform .6s ease; }
+.js main img.waiting { opacity: 0; }
 
 /* Gentle hover on grid photos */
 .tile img, .card img, .post-card img { transition: opacity 1s ease, transform .6s ease; }
@@ -193,7 +217,7 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
-  .js main img { opacity: 1; }
+  .js main img.waiting { opacity: 1; }
 }
 
 /* ---------- Dark mode: follows the visitor's device setting ---------- */
@@ -203,6 +227,7 @@ h1, h2, h3 { font-weight: normal; line-height: 1.2; font-family: var(--hand); }
     --muted: #9a9894;
     --paper: #121212;
     --line: #333;
+    --placeholder: #242424;
     --overlay: rgba(14,14,14,.97);
   }
   /* The handwritten logo is black artwork, so flip it to white on dark pages */
