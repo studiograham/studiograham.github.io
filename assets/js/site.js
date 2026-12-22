@@ -42,6 +42,9 @@ document.documentElement.classList.add("js");
   var caption = lb.querySelector(".lb-caption");
   var current = 0;
   var lastFocus = null;
+  // Collections only: where to go after the last photo
+  var gallery = document.querySelector(".gallery[data-next]");
+  var nextUrl = gallery ? gallery.getAttribute("data-next") : null;
 
   function show(i, instant) {
     current = (i + tiles.length) % tiles.length;
@@ -64,6 +67,10 @@ document.documentElement.classList.add("js");
     var n = new Image();
     n.src = tiles[(current + 1) % tiles.length].getAttribute("href");
   }
+  function forward() {
+    if (nextUrl && current === tiles.length - 1) window.location.href = nextUrl;
+    else show(current + 1);
+  }
   function open(i) {
     lastFocus = document.activeElement;
     show(i, true);
@@ -85,13 +92,13 @@ document.documentElement.classList.add("js");
   });
   lb.querySelector(".lb-close").addEventListener("click", close);
   lb.querySelector(".lb-prev").addEventListener("click", function () { show(current - 1); });
-  lb.querySelector(".lb-next").addEventListener("click", function () { show(current + 1); });
+  lb.querySelector(".lb-next").addEventListener("click", forward);
   lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
   document.addEventListener("keydown", function (e) {
     if (!lb.classList.contains("open")) return;
     if (e.key === "Escape") close();
     else if (e.key === "ArrowLeft") show(current - 1);
-    else if (e.key === "ArrowRight") show(current + 1);
+    else if (e.key === "ArrowRight") forward();
   });
 
   // Swipe on phones
@@ -100,7 +107,14 @@ document.documentElement.classList.add("js");
   lb.addEventListener("touchend", function (e) {
     if (startX === null) return;
     var dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
+    if (dx < -40) forward();
+    else if (dx > 40) show(current - 1);
     startX = null;
   });
+
+  // Arriving from the end of the previous collection: carry on in the viewer
+  if (nextUrl && window.location.hash === "#view") {
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+    open(0);
+  }
 })();
