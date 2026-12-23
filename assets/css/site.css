@@ -1,3 +1,18 @@
+/* MARKS: Luke's own pen marks, traced from paper. Used as masks, so they take the text colour. */
+:root {
+  --line-1: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 463 10' preserveAspectRatio='none'%3E%3Cpath d='M414 9C407 9 397 8 391 8C385 8 378 8 375 8C372 7 366 7 356 8C340 8 337 8 328 7C320 6 283 6 262 7C255 8 251 8 247 7C244 7 235 7 225 7C213 7 206 6 203 6C188 4 188 4 177 5C171 5 164 5 163 5C156 6 152 6 146 6C139 4 136 4 131 5C125 6 119 6 111 6C105 5 103 5 98 6C93 7 91 7 87 6C84 6 82 6 79 6C72 7 68 7 61 6C47 5 36 5 31 6C28 6 24 6 18 6C8 7 6 7 5 8C4 11 0 8 0 4C0 2 0 1 20 2C26 2 28 2 29 1C32 0 44 0 55 1C71 3 72 3 75 2C79 1 81 1 91 2C93 2 95 2 97 2C99 1 101 1 106 1C120 2 127 1 130 1C132 0 143 0 147 1C150 2 160 2 164 1C170 0 196 0 200 1C202 2 205 2 222 2C233 2 245 2 249 2C254 3 258 3 267 2C274 2 286 2 295 2C303 2 311 2 312 2C315 1 322 2 331 3C337 3 341 3 356 3C370 2 376 3 379 3C382 3 390 4 398 4C405 4 415 4 421 4C426 5 433 5 437 5C440 5 444 5 445 5C445 6 448 6 450 6C454 5 454 5 454 3C454 0 456 -1 458 2C459 2 460 4 461 5C464 8 464 10 461 9C460 9 459 9 458 9C455 10 431 10 414 9Z'/%3E%3C/svg%3E");
+  --line-2: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 453 10' preserveAspectRatio='none'%3E%3Cpath d='M448 10C443 8 434 8 386 7C369 7 362 7 355 6C347 6 345 6 337 6C332 6 324 7 318 7C313 7 303 7 296 7C289 7 280 7 276 7C262 6 242 6 231 6C218 7 217 7 193 6C177 6 168 6 159 5C153 4 144 4 138 5C133 6 115 6 112 5C111 5 106 5 101 5C96 5 82 6 69 6C57 6 47 6 46 6C45 6 41 6 37 6C30 5 28 5 23 6C19 7 16 7 12 7C8 7 6 7 4 7C1 8 0 7 0 5C1 4 2 3 10 3C18 3 21 3 22 2C24 1 38 0 41 1C43 2 47 2 53 1C57 1 96 0 112 0C131 1 134 1 145 0C152 0 158 0 163 0C167 1 172 1 176 1C185 2 223 2 237 1C250 1 260 1 275 2C287 2 290 2 319 2C347 2 347 2 355 2C359 2 368 3 374 3C381 3 387 3 387 3C388 3 391 3 395 3C399 2 403 2 403 2C403 2 411 3 421 3C430 3 440 4 442 4C445 4 448 4 449 4C452 5 453 5 453 7C453 9 452 10 448 10Z'/%3E%3C/svg%3E");
+  --line-3: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 456 14' preserveAspectRatio='none'%3E%3Cpath d='M4 13C3 12 2 12 1 12C0 12 0 12 0 11C1 8 3 8 7 9C9 10 17 10 19 10C24 9 32 8 40 9C47 9 49 9 51 9C53 8 56 8 59 8C62 8 66 7 67 7C69 7 77 7 84 6C92 6 105 6 114 6C122 6 132 6 135 5C139 5 145 5 149 5C159 4 164 4 170 3C175 2 180 2 191 1C194 1 200 1 204 1C208 1 215 1 220 1C233 1 247 2 248 2C248 2 253 2 259 2C267 1 269 1 273 2C278 3 285 3 291 2C298 1 313 1 317 2C320 2 325 2 339 2C361 2 364 2 404 2C437 3 446 2 450 1C453 0 455 0 456 2C457 4 456 5 453 5C452 5 450 5 449 5C448 6 447 6 446 6C445 6 442 6 440 6C436 7 431 7 398 7C371 6 354 6 343 7C331 7 325 7 322 7C312 6 306 5 300 6C288 7 285 7 276 6C268 6 266 5 263 6C260 6 255 6 246 6C194 5 189 5 172 7C153 10 119 11 80 11C68 11 66 11 58 13C54 13 51 13 41 13C32 13 28 13 25 14C17 15 8 14 4 13Z'/%3E%3C/svg%3E");
+  --line-4: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 479 16' preserveAspectRatio='none'%3E%3Cpath d='M68 16C66 16 60 15 55 15C49 14 42 14 39 13C37 13 33 13 31 12C30 12 27 12 26 12C25 12 23 11 21 11C20 11 16 10 14 10C11 10 9 9 8 9C6 8 6 8 4 10C0 12 -2 10 1 7C2 6 3 6 5 6C7 6 10 6 12 6C14 6 16 6 20 6C22 7 26 7 29 8C32 8 36 8 39 9C42 9 45 10 47 10C48 10 51 10 54 10C65 12 86 12 99 11C106 10 119 9 131 8C136 8 140 8 142 8C142 8 146 7 150 7C154 7 160 7 164 6C168 6 173 6 175 5C178 5 182 5 185 4C187 4 192 4 196 4C199 4 203 4 205 3C209 2 219 2 232 2C246 2 250 2 267 1C288 0 299 0 308 0C318 1 322 1 335 0C339 0 344 1 348 1C351 1 360 1 367 2C378 2 382 2 383 3C384 3 386 3 391 3C405 3 416 4 418 4C420 4 427 5 436 5C444 5 453 5 455 5C461 6 465 6 468 5C471 4 471 4 475 6C480 9 480 12 475 10C473 10 472 10 466 10C462 10 453 10 447 10C440 9 431 9 426 9C422 9 414 9 409 8C405 8 396 8 389 8C376 7 366 7 356 6C347 5 266 5 260 6C257 6 247 6 237 6C217 7 213 7 192 9C186 9 180 10 177 10C174 10 167 11 162 11C158 11 148 12 141 12C121 13 114 14 108 14C104 15 101 15 99 15C98 15 94 16 92 16C88 16 75 16 68 16Z'/%3E%3C/svg%3E");
+  --line-5: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 488 18' preserveAspectRatio='none'%3E%3Cpath d='M56 17C51 17 46 16 39 15C35 14 10 13 6 14C3 14 0 14 0 12C0 11 8 10 16 10C19 10 24 10 28 10C32 10 35 10 37 10C39 10 43 11 45 11C47 12 51 12 53 13C58 13 87 13 97 12C101 12 108 12 112 12C121 11 156 11 176 11C183 11 190 11 191 11C194 11 195 11 211 11C227 11 247 10 251 9C252 9 256 9 259 8C263 8 267 8 269 8C272 7 277 7 281 7C286 8 291 7 293 7C296 7 302 7 306 6C313 6 314 6 318 5C320 5 322 4 324 4C325 4 327 4 328 4C330 4 335 3 339 3C343 3 348 2 350 2C352 2 355 2 357 2C359 2 363 1 365 1C370 0 409 0 422 1C425 2 430 2 432 2C435 2 440 2 442 3C445 3 449 3 450 3C452 3 455 4 458 4C462 4 464 5 470 4C474 4 478 4 480 4C481 4 483 4 484 4C486 3 487 3 488 4C489 6 487 8 483 8C482 8 478 8 476 9C470 9 465 9 455 8C446 7 429 6 416 5C412 5 406 5 403 5C398 4 386 4 363 5C349 6 321 8 318 9C317 9 315 10 314 10C312 10 310 10 309 10C306 11 282 12 277 11C275 11 262 12 258 12C256 13 247 14 239 15C236 15 209 15 176 15C145 15 118 15 118 16C117 16 112 16 106 16C101 16 94 17 92 17C86 18 65 18 56 17Z'/%3E%3C/svg%3E");
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 290 115'%3E%3Cpath stroke='%23000' stroke-width='9.5' stroke-linejoin='round' d='M199 105C197 103 198 102 202 100C203 99 204 98 205 98C206 97 207 96 208 96C208 96 210 94 212 93C214 91 216 90 217 89C219 88 237 69 242 64C249 55 261 43 264 41C266 40 267 39 266 38C266 38 263 37 260 36C248 33 243 30 230 24C211 14 206 10 201 7C200 6 200 5 200 5C198 5 194 4 194 4C194 3 193 3 193 2C193 -1 196 -1 200 2C201 2 203 4 204 4C206 5 207 6 208 6C211 8 214 10 222 14C226 16 230 19 231 20C235 22 246 27 252 29C254 30 257 31 258 32C262 33 271 35 277 36C283 36 282 39 277 40C270 40 263 46 248 63C231 83 214 98 204 104C200 105 200 106 199 105ZM218 49C217 48 215 48 213 48C211 48 208 47 206 47C205 47 199 46 195 46C190 46 182 46 176 45C170 45 161 45 150 45C97 46 79 46 61 44C58 44 54 43 51 43C49 43 44 43 40 42C37 42 33 41 31 41C29 41 27 40 25 40C20 39 17 39 16 40C16 42 15 42 13 40C12 39 12 39 9 39C2 40 -2 38 1 35C1 34 5 34 6 35C6 36 6 36 7 35C8 34 15 34 22 35C34 38 47 39 71 40C83 41 86 41 115 41C168 41 175 41 182 41C186 42 191 42 193 42C195 42 200 42 204 42C208 42 212 43 213 43C214 43 216 44 217 44C220 44 222 46 222 47C222 49 221 50 218 49Z'/%3E%3C/svg%3E");
+  --down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 135 93'%3E%3Cpath stroke='%23000' stroke-width='7.5' stroke-linejoin='round' d='M50 82C40 76 35 72 31 64C31 63 29 61 29 60C26 55 18 42 18 41C17 39 14 35 12 33C11 32 10 30 10 30C10 29 8 28 7 27C4 24 0 21 0 20C0 18 4 18 6 20C8 21 14 27 16 30C17 31 19 34 21 37C23 40 25 43 26 44C28 49 36 62 38 65C42 70 44 72 48 75C56 80 56 80 57 76C57 75 58 73 59 72C60 70 61 68 62 66C63 64 64 62 65 61C65 60 66 59 67 58C67 56 68 55 72 50C72 49 74 48 75 46C77 44 79 42 79 41C81 38 92 28 99 20C105 15 106 14 112 9C122 1 126 -1 127 0C127 1 127 1 122 5C120 7 117 10 116 11C114 12 112 14 111 15C108 17 95 29 92 33C91 34 88 37 87 39C85 40 83 42 83 43C82 44 81 46 79 47C75 53 71 58 69 61C68 63 67 65 66 66C66 67 65 68 65 68C65 69 65 70 64 72C63 74 62 76 62 76C62 77 61 78 61 80C60 82 59 83 59 83C59 84 57 85 56 85C56 85 53 84 50 82Z'/%3E%3C/svg%3E");
+  --cross: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 66 74'%3E%3Cpath stroke='%23000' stroke-width='1.2' stroke-linejoin='round' d='M0 72C0 70 2 65 4 61C5 59 10 52 13 48C19 40 22 36 23 36C24 35 22 29 18 23C13 17 8 4 10 2C12 -1 14 0 14 4C14 5 14 6 16 9C21 20 27 30 28 30C28 30 34 24 49 10C57 2 58 1 60 1C66 -1 67 1 61 4C60 4 58 6 55 10C52 12 48 16 47 18C41 23 31 33 30 34C30 34 30 35 31 37C32 38 33 40 33 41C34 42 35 43 36 44C36 46 37 47 38 48C40 53 46 62 49 65C51 68 52 68 54 68C57 68 57 70 53 71C51 72 46 69 44 67C43 66 42 64 41 62C39 60 34 54 34 52C34 51 33 50 32 48C30 46 30 44 30 44C30 43 26 39 26 39C25 39 24 40 23 42C22 43 20 45 20 46C19 46 18 48 17 49C16 51 14 53 11 56C10 58 8 60 8 61C7 63 6 65 5 66C4 66 4 68 3 69C3 70 1 73 0 73C0 73 0 73 0 72Z'/%3E%3C/svg%3E");
+  --rule-1: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1629 22' preserveAspectRatio='none'%3E%3Cpath d='M1 22C-1 21 0 19 2 19C2 18 4 18 4 17C5 17 6 17 7 17C7 17 9 16 10 16C13 15 18 15 23 16C29 17 36 16 46 14C48 14 51 14 53 13C56 13 59 12 61 12C63 12 66 11 68 11C69 11 72 11 73 11C75 11 81 10 86 10C99 10 115 10 122 9C124 8 128 8 130 8C131 8 134 7 135 7C148 5 150 5 153 5C155 4 158 4 160 4C173 2 195 1 205 2C208 2 212 3 215 3C218 3 222 4 223 4C228 4 245 5 252 4C256 4 261 4 265 3C280 2 306 2 313 4C314 4 318 4 321 5C328 5 334 6 340 7C344 8 351 9 363 9C368 9 375 10 378 10C380 10 387 11 393 11C408 11 420 12 422 12C422 13 424 13 426 13C427 13 429 13 430 13C431 14 434 14 437 14C439 14 444 15 448 15C463 17 476 17 498 17C510 17 520 16 520 16C520 16 558 15 582 15C601 14 617 14 632 13C671 11 690 10 736 10C754 10 773 10 778 10C783 10 792 10 798 9C809 9 817 9 835 8C876 6 896 5 932 5C947 5 960 4 962 4C969 4 992 3 995 3C996 3 1002 3 1008 2C1014 2 1020 2 1021 2C1022 2 1027 2 1032 2C1037 1 1044 1 1048 1C1056 0 1104 0 1109 1C1111 1 1115 1 1118 1C1122 1 1126 2 1129 2C1142 3 1151 3 1165 4C1173 4 1184 4 1189 4C1194 5 1198 5 1198 5C1198 5 1205 5 1214 5C1232 6 1243 6 1248 7C1255 8 1279 8 1331 8C1374 8 1382 8 1388 9C1394 10 1400 10 1426 11C1431 11 1447 11 1461 12C1476 12 1493 12 1501 12C1513 12 1520 12 1534 11C1537 11 1539 11 1540 11C1542 9 1571 8 1581 10C1600 13 1611 13 1614 10C1615 9 1617 9 1619 9C1620 9 1623 9 1625 9C1628 9 1629 10 1629 12C1629 13 1629 13 1624 14C1619 14 1618 14 1616 15C1613 16 1597 16 1588 15C1571 13 1552 12 1544 14C1529 17 1521 17 1478 16C1462 16 1443 16 1435 16C1418 16 1398 15 1389 14C1373 13 1370 13 1328 13C1283 13 1265 12 1264 12C1264 12 1259 11 1253 11C1248 11 1239 11 1234 10C1228 10 1217 10 1209 10C1200 10 1191 9 1187 9C1184 9 1178 9 1173 9C1165 9 1156 8 1150 8C1140 8 1129 7 1126 7C1124 6 1122 6 1121 6C1120 6 1115 6 1111 6C1093 5 1068 5 1058 5C1055 5 1046 6 1036 6C1020 6 1012 7 995 8C990 8 984 8 982 8C979 8 972 8 966 9C955 9 935 10 910 10C899 10 894 10 870 11C846 12 818 13 813 14C811 14 802 14 794 14C785 14 772 15 765 15C758 15 741 15 728 15C694 15 684 15 678 16C674 16 666 16 659 17C652 17 640 17 634 18C619 18 602 19 577 20C557 20 546 20 518 21C494 22 463 22 449 20C447 20 443 20 440 20C430 19 426 18 422 18C419 17 416 17 414 17C411 17 407 17 405 17C403 16 396 16 391 16C364 15 336 13 335 12C335 12 328 11 320 10C318 10 315 9 314 9C306 8 280 7 267 8C247 10 230 10 215 8C199 6 180 6 160 9C150 10 141 11 140 11C140 12 138 12 135 12C133 12 129 13 126 13C123 14 118 14 115 14C113 14 108 15 106 15C103 15 95 15 88 15C69 16 63 16 49 19C45 19 40 20 38 21C32 22 28 22 24 21C20 20 16 20 11 21C6 22 2 22 1 22Z'/%3E%3C/svg%3E");
+  --rule-2: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1658 28' preserveAspectRatio='none'%3E%3Cpath d='M6 27C5 26 4 26 2 26C0 26 0 26 0 26C0 25 7 23 12 22C18 22 22 22 27 20C40 18 49 16 52 15C62 14 80 12 88 12C100 11 107 11 114 10C117 10 122 9 125 9C128 8 132 8 134 8C136 7 141 7 145 6C149 6 152 6 152 6C154 5 169 4 181 4C188 4 196 3 198 3C200 3 210 3 220 3C271 5 311 5 334 3C339 3 343 3 343 3C344 3 398 4 422 4C447 4 473 4 483 3C502 3 517 2 532 2C540 2 551 2 555 1C559 1 564 1 566 1C569 1 586 1 604 1C627 0 642 0 652 1C672 1 693 2 706 2C712 2 718 3 720 3C721 3 727 3 732 3C738 3 766 4 794 4C823 4 856 4 867 4C878 4 901 5 918 5C968 6 1006 6 1025 7C1031 7 1042 8 1049 8C1056 8 1063 8 1065 8C1078 9 1177 9 1201 9C1207 8 1219 8 1229 8C1239 8 1250 7 1254 7C1283 5 1303 5 1396 4C1422 4 1432 4 1460 3C1478 2 1539 2 1562 2C1597 3 1631 2 1652 0C1655 0 1657 1 1657 3C1658 5 1657 5 1649 6C1645 6 1641 6 1639 6C1632 7 1594 8 1564 8C1550 7 1523 7 1504 7C1485 7 1469 8 1468 8C1466 8 1463 8 1460 8C1450 9 1419 9 1372 9C1348 10 1325 10 1322 10C1319 10 1308 10 1299 11C1289 11 1277 11 1273 11C1268 12 1260 12 1254 12C1249 12 1244 12 1244 13C1244 13 1233 13 1220 13C1207 13 1196 14 1196 14C1196 14 1105 14 1089 14C1079 13 1065 13 1050 13C1046 13 1018 12 996 11C980 11 961 10 938 10C931 10 924 10 921 10C918 10 907 10 896 9C886 9 871 9 865 9C858 9 826 9 794 9C759 8 732 8 727 8C722 8 711 7 702 7C693 7 683 7 680 6C677 6 671 6 665 6C660 6 651 6 647 6C635 5 580 5 563 6C555 6 546 6 542 6C526 7 496 8 488 8C466 9 435 9 390 9C352 8 339 8 314 9C288 9 260 9 221 8C202 8 195 8 188 8C184 9 176 9 171 9C162 10 149 11 148 11C148 11 145 11 143 12C132 12 124 13 123 14C123 14 117 14 110 15C98 16 88 17 85 17C78 17 64 18 55 20C46 21 36 23 34 24C32 24 31 24 30 24C30 24 27 25 25 25C17 27 8 28 6 27Z'/%3E%3C/svg%3E");
+}
+/* END MARKS */
+
 /* Studio|Graham — site styles */
 
 /* Luke's handwriting fonts. "Old" is the one the Squarespace site used everywhere.
@@ -31,6 +46,7 @@
   --accent: #253551;
   --line: #ddd;
   --placeholder: #ececec;
+  --rule: #b9b9b9;
   --overlay: rgba(255,255,255,.97);
   color-scheme: light dark;
   --gap: 12px;
@@ -79,8 +95,30 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
 body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-bottom: 20px; }
 .site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: clamp(1.6rem, 2.6vw, 2.4rem); }
 .site-nav a { text-decoration: none; }
-.site-nav a:hover, .site-nav a.active { text-decoration: underline; }
 .menu-toggle { display: none; }
+
+/* Hand-drawn arrows and cross, sized to the text beside them */
+.mark { display: inline-block; background: currentColor; }
+.arrow { width: 1.15em; height: .45em; vertical-align: .02em; -webkit-mask: var(--arrow) center / contain no-repeat; mask: var(--arrow) center / contain no-repeat; }
+.arrow.back { transform: scaleX(-1); }
+.cross { width: .75em; height: .8em; -webkit-mask: var(--cross) center / contain no-repeat; mask: var(--cross) center / contain no-repeat; }
+
+/* Hand-drawn underlines. Neighbouring links get different lines so they don't look stamped */
+.site-nav a, .site-footer nav a, .hero-text a, .next-steps a, .next-link a, .pager a, .post-card .more { position: relative; text-decoration: none; --line-now: var(--line-1); --line-h: 3.8px; }
+.next-link a, .post-card .more { display: inline-block; }
+.pager { line-height: 1.4; }
+.pager a { padding-bottom: .25em; }
+.pager a:last-child { text-align: right; }
+.site-nav a:nth-child(5n+2), .site-footer nav a:nth-child(2), .next-steps a:nth-child(2), .pager a:last-child { --line-now: var(--line-2); }
+.site-nav a:nth-child(5n+3), .site-footer nav a:nth-child(3), .next-link a { --line-now: var(--line-3); --line-h: 5px; }
+.site-nav a:nth-child(5n+4), .hero-text a { --line-now: var(--line-4); --line-h: 5.6px; }
+.site-nav a:nth-child(5n) { --line-now: var(--line-5); --line-h: 6.2px; }
+.site-nav a:hover::after, .site-nav a.active::after, .site-footer nav a:hover::after, .hero-text a::after, .next-steps a::after, .next-link a::after, .pager a::after, .post-card .more::after {
+  content: ""; position: absolute; left: -1px; right: -1px; bottom: .06em; height: var(--line-h); background: currentColor;
+  -webkit-mask: var(--line-now) center / 100% 100% no-repeat; mask: var(--line-now) center / 100% 100% no-repeat; }
+
+.site-nav a:hover::after, .site-nav a.active::after { bottom: .17em; }
+.hero-text a::after { bottom: 7px; }
 
 /* Home: full-screen photo behind the header */
 .home .site-header { position: absolute; inset: 0 0 auto 0; }
@@ -142,18 +180,22 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
 .prose h1 { font-size: 3rem; margin-top: 0; }
 .next-steps { display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 1.8rem; line-height: 1.5; }
 .prose h2 { font-size: 2.3rem; margin: 32px 0 8px; }
-.gear details { border-top: 1px solid var(--line); padding: 10px 0; }
-.gear details:last-child { border-bottom: 1px solid var(--line); }
-.gear summary { font-size: 2rem; cursor: pointer; }
+.gear details { position: relative; padding: 12px 0; }
+.gear details::before, .gear details:last-child::after { content: ""; position: absolute; left: 0; width: min(300px, 80%); top: -3px; height: 6px; background: var(--rule); -webkit-mask: var(--rule-1) center / 100% 100% no-repeat; mask: var(--rule-1) center / 100% 100% no-repeat; }
+.gear details:nth-child(even)::before, .gear details:last-child::after { -webkit-mask-image: var(--rule-2); mask-image: var(--rule-2); }
+.gear details:last-child::after { top: auto; bottom: -3px; }
+.gear summary { font-size: 2rem; cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; }
+.gear summary::-webkit-details-marker { display: none; }
+.gear summary::before { content: ""; width: 20px; height: 15px; flex: none; background: currentColor; -webkit-mask: var(--down) center / contain no-repeat; mask: var(--down) center / contain no-repeat; transform: rotate(-90deg); transition: transform .25s ease; }
+.gear details[open] summary::before { transform: none; }
 .gear h3 { font-size: 1.7rem; margin: 14px 0 2px; }
 .gear ul { list-style: none; padding: 0; margin: 0; }
 .contact p { font-size: 2rem; }
 
 /* Footer */
 .site-footer { padding: 24px var(--pad) 32px; text-align: center; color: var(--muted); font-size: .85rem; }
-.site-footer nav { display: flex; justify-content: center; gap: 20px; font-size: 1.7rem; color: var(--ink); }
+.site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; font-size: 1.7rem; color: var(--ink); }
 .site-footer a { text-decoration: none; }
-.site-footer a:hover { text-decoration: underline; }
 .site-footer p { margin: 8px 0 0; }
 
 /* Lightbox */
@@ -237,6 +279,7 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
     --paper: #121212;
     --line: #333;
     --placeholder: #242424;
+    --rule: #555;
     --overlay: rgba(14,14,14,.97);
   }
   /* On the home page the logo and menu sit on a pale photo, so they stay dark

@@ -31,9 +31,9 @@ document.documentElement.classList.add("js");
   lb.setAttribute("aria-label", "Photo viewer");
   lb.innerHTML =
     '<img alt="">' +
-    '<button class="lb-close" aria-label="Close">&times;</button>' +
-    '<button class="lb-prev" aria-label="Previous photo">&larr;</button>' +
-    '<button class="lb-next" aria-label="Next photo">&rarr;</button>' +
+    '<button class="lb-close" aria-label="Close"><span class="mark cross"></span></button>' +
+    '<button class="lb-prev" aria-label="Previous photo"><span class="mark arrow back"></span></button>' +
+    '<button class="lb-next" aria-label="Next photo"><span class="mark arrow"></span></button>' +
     '<div class="lb-count"><span class="lb-caption"></span><span class="lb-num"></span></div>';
   document.body.appendChild(lb);
   var big = lb.querySelector("img");
