@@ -71,7 +71,7 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
   position: relative; z-index: 10;
 }
 .logo img { display: block; width: clamp(64px, 6vw, 76px); height: auto; }
-.home .logo img { width: clamp(190px, 21vw, 260px); }
+.home .logo img { width: clamp(230px, 25vw, 320px); }
 body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-bottom: 20px; }
 .site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: clamp(1.6rem, 2.6vw, 2.4rem); }
 .site-nav a { text-decoration: none; }
@@ -169,7 +169,7 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
   body { font-size: 1.05rem; }
   .site-header { align-items: center; padding-top: 18px; padding-bottom: 18px; }
   .logo img { width: 60px; }
-  .home .logo img { width: min(200px, 54vw); }
+  .home .logo img { width: min(230px, 60vw); }
   .menu-toggle { flex-shrink: 0; margin-right: 2px; display: block; background: none; border: 0; font-family: var(--hand); font-size: 1.8rem; color: inherit; cursor: pointer; padding: 4px 0; }
   .site-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: center; gap: 6px;
               background: var(--overlay); padding: 16px 0 24px; color: var(--ink); text-shadow: none; }
