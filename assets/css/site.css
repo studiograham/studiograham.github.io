@@ -89,7 +89,7 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
 .logo img { display: block; width: clamp(64px, 6vw, 76px); height: auto; }
 .home .logo img { width: clamp(190px, 21vw, 260px); }
 .about .site-nav, .about .menu-toggle { margin-left: auto; }
-.about-logo { margin: 0 0 28px; }
+.about-logo { display: block; width: fit-content; margin: 0 auto 28px; }
 .about-logo img { display: block; width: clamp(190px, 20vw, 250px); height: auto; margin: 0 auto; }
 .about .prose h1 { text-align: center; }
 body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-bottom: 20px; }
@@ -203,6 +203,7 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
 .lb.open { display: flex; align-items: center; justify-content: center; }
 .lb img { max-width: calc(100vw - 120px); max-height: calc(100vh - 100px); width: auto; height: auto; object-fit: contain; box-shadow: 0 2px 20px rgba(0,0,0,.12); }
 .lb button { position: absolute; background: none; border: 0; font-family: var(--hand); font-size: 2.6rem; color: var(--ink); cursor: pointer; padding: 10px 16px; }
+.lb .lb-prev, .lb .lb-next { padding: 10px 6px; }
 .lb .lb-close { top: 8px; right: 12px; }
 .lb .lb-prev { left: 4px; top: 50%; transform: translateY(-50%); }
 .lb .lb-next { right: 4px; top: 50%; transform: translateY(-50%); }
