@@ -70,7 +70,9 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
   padding: 28px var(--pad) 28px;
   position: relative; z-index: 10;
 }
-.logo img { width: clamp(220px, 30vw, 360px); height: auto; }
+.logo img { display: block; width: clamp(64px, 6vw, 76px); height: auto; }
+.home .logo img { width: clamp(190px, 21vw, 260px); }
+body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-bottom: 20px; }
 .site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: clamp(1.6rem, 2.6vw, 2.4rem); }
 .site-nav a { text-decoration: none; }
 .site-nav a:hover, .site-nav a.active { text-decoration: underline; }
@@ -166,7 +168,8 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
 @media (max-width: 700px) {
   body { font-size: 1.05rem; }
   .site-header { align-items: center; padding-top: 18px; padding-bottom: 18px; }
-  .logo img { width: min(270px, 68vw); }
+  .logo img { width: 60px; }
+  .home .logo img { width: min(200px, 54vw); }
   .menu-toggle { flex-shrink: 0; margin-right: 2px; display: block; background: none; border: 0; font-family: var(--hand); font-size: 1.8rem; color: inherit; cursor: pointer; padding: 4px 0; }
   .site-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: center; gap: 6px;
               background: var(--overlay); padding: 16px 0 24px; color: var(--ink); text-shadow: none; }
@@ -232,9 +235,8 @@ h1, h2, h3, .site-nav, .menu-toggle, .card span, .post-card .more, .next-link, .
     --placeholder: #242424;
     --overlay: rgba(14,14,14,.97);
   }
-  /* The handwritten logo is black artwork, so flip it to white on dark pages */
-  body:not(.home) .logo img { filter: invert(1); }
-  /* On the home page the logo and menu sit on a pale photo, so they stay dark */
+  /* On the home page the logo and menu sit on a pale photo, so they stay dark
+     (other pages switch to the white logo in the HTML) */
   .home .site-header.nav-open .site-nav { color: var(--ink); }
   .lb img { box-shadow: 0 2px 24px rgba(0,0,0,.6); }
   /* Photos keep their true colours; just soften the hover dimming */
