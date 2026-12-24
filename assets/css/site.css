@@ -119,6 +119,10 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
 
 .site-nav a:hover::after, .site-nav a.active::after { bottom: .17em; }
 .hero-text a::after { bottom: 7px; }
+/* Blog list: the line only shows while Read more is hovered, tapped (site.js) or reached by keyboard */
+.post-card .more::after { display: none; }
+.post-card .more:is(:active, :focus-visible, .tapped)::after { display: block; }
+@media (hover: hover) { .post-card .more:hover::after { display: block; } }
 
 /* Home: full-screen photo behind the header */
 .home .site-header { position: absolute; inset: 0 0 auto 0; }

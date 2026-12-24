@@ -20,6 +20,16 @@ document.documentElement.classList.add("js");
     });
   }
 
+  // Read more links: draw the line as soon as a finger lands, and clear it after a scroll or on coming back
+  document.querySelectorAll(".post-card .more").forEach(function (link) {
+    function clear() { link.classList.remove("tapped"); }
+    link.addEventListener("touchstart", function () { link.classList.add("tapped"); }, { passive: true });
+    link.addEventListener("touchmove", clear, { passive: true });
+    link.addEventListener("touchcancel", clear);
+    link.addEventListener("touchend", function () { setTimeout(clear, 1500); });
+    window.addEventListener("pageshow", clear);
+  });
+
   // Lightbox
   var tiles = Array.prototype.slice.call(document.querySelectorAll("a[data-lightbox]"));
   if (!tiles.length) return;
