@@ -179,6 +179,31 @@ body:not(.home) .site-header { align-items: center; padding-top: 20px; padding-b
 .post-gallery { margin: 24px 0; }
 .pager { display: flex; justify-content: space-between; gap: 20px; max-width: 900px; margin: 40px auto 0; font-size: 1.5rem; }
 
+/* Comments under each post */
+.comments { max-width: 720px; margin: 56px auto 0; }
+.comments h2 { font-size: 2.3rem; margin: 0 0 12px; }
+.comments h3 { font-size: 1.9rem; margin: 0 0 12px; }
+.comments-note { color: var(--muted); font-size: 1rem; line-height: 1.5; margin: 0 0 16px; }
+.comment-list { list-style: none; margin: 0 0 40px; padding: 0; }
+.comment { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.comment-head { margin: 0 0 2px; overflow-wrap: anywhere; }
+.comment-head strong { font-weight: 600; }
+.comment-head time { color: var(--muted); font-size: .9rem; margin-left: 8px; }
+.comment-body { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-reply { margin-top: 12px; padding-left: 18px; border-left: 2px solid var(--rule); }
+.comment-reply .callout-label { margin: 0; color: var(--muted); font-size: .9rem; }
+.comment-form label { display: block; margin-bottom: 4px; }
+.comment-form label span { color: var(--muted); }
+.comment-form input, .comment-form textarea { display: block; width: 100%; font: inherit; color: inherit; background: transparent; border: 1px solid #8a8a8a; border-radius: 2px; padding: 8px 12px; margin-bottom: 16px; }
+.comment-form textarea { min-height: 120px; resize: vertical; }
+.comment-form button { font-family: var(--hand); font-size: 1.7rem; line-height: 1.2; -webkit-text-stroke: .022em currentColor; color: var(--paper); background: var(--ink); border: 0; border-radius: 2px; min-height: 44px; padding: 8px 22px; cursor: pointer; }
+.comment-form button:disabled { opacity: .5; }
+.comment-form .comment-trap { position: absolute; left: -9999px; }
+.comment-result { margin: 12px 0 0; }
+.comment-result:empty { display: none; }
+.comment-result.is-error { color: #b3261e; }
+@media (prefers-color-scheme: dark) { .comment-result.is-error { color: #ff9a8f; } }
+
 /* About / Contact */
 .prose { max-width: 720px; margin: 0 auto; }
 .prose h1 { font-size: 3rem; margin-top: 0; }
